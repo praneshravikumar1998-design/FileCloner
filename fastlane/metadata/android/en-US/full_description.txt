@@ -1,0 +1,18 @@
+File Cloner makes many copies of any file in a few taps.
+
+Pick a file of any type, choose how many copies you need (1 to 500), and optionally set a name prefix. The copies are numbered automatically, for example report_001.pdf, report_002.pdf and so on.
+
+<b>Features</b>
+<ul>
+<li>Works with any file type</li>
+<li>1 to 500 copies at once</li>
+<li>Save all copies, or only the ones you tick, as a single ZIP file</li>
+<li>Save any single copy to your device</li>
+<li>Send copies to Google Drive, OneDrive, Dropbox or any other app on your phone through Android's share sheet</li>
+<li>Copies are made on the fly, so 500 copies of a large file do not need 500 times the storage</li>
+</ul>
+
+<b>Privacy</b>
+The app has no permissions, no internet access, no ads, no tracking and no accounts. Your files stay on your device unless you choose to share them with another app.
+
+Only copy files you own or have permission to copy.
